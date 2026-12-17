@@ -17,7 +17,7 @@ Your saves keep working. Saves you load use the difficulty you picked in the pat
 
 The voices are in the series' own made-up language in every version, so they stay the same.
 
-Tested on a Japanese Xbox 360 (RGH, playing original Xbox games through backward compatibility) with English text.
+Tested on a Japanese Xbox 360 (RGH, playing original Xbox games through backward compatibility) with English text and both difficulty settings.
 
 ## What you need
 
