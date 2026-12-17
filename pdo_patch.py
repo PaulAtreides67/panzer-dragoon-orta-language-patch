@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-r"""Panzer Dragoon Orta (Japanese Xbox disc): choose the game language and difficulty.
+r"""Panzer Dragoon Orta (Xbox): choose the game language and difficulty.
 
 Give it the game's default.xbe, or the game folder that contains it:
 
@@ -155,11 +155,11 @@ def problem_text(kind, detail, is_backup):
     if is_backup:
         return ("default.xbe.bak is not an original file (%s). Delete default.xbe.bak, "
                 "put the original default.xbe back in place, and run this again." % detail)
-    text = ("this doesn't look like default.xbe from the Japanese Panzer Dragoon Orta disc (%s)."
+    text = ("this doesn't look like default.xbe from Panzer Dragoon Orta (%s)."
             % detail)
     if kind == "bytes":
         text += (" It may already have been patched by another tool. Use the original "
-                 "default.xbe from the Japanese disc.")
+                 "default.xbe from your disc.")
     return text
 
 
@@ -200,7 +200,7 @@ def read_input(path):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(
-        description="Choose the language and difficulty of the Japanese Panzer Dragoon Orta disc.")
+        description="Choose the language and difficulty of Panzer Dragoon Orta (Xbox).")
     ap.add_argument("--lang", choices=[code for code, _b, _n in LANGUAGES],
                     help="game language: jp, en, de, fr, es or it (asked if left out)")
     ap.add_argument("--difficulty", choices=["us", "jp"],
@@ -270,7 +270,7 @@ def main(argv=None):
 
     sha_in = hashlib.sha1(orig).hexdigest()
     if sha_in != STOCK_SHA1:
-        print("note: this file is not the stock Japanese default.xbe (SHA-1 differs), "
+        print("note: this default.xbe is not the version the patch was made from (SHA-1 differs), "
               "but all the bytes the patch needs match, so going on.")
 
     data = build_output(orig, sections, todo, args.verbose)

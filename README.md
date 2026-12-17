@@ -1,17 +1,17 @@
-# Panzer Dragoon Orta (Japanese disc) – language and difficulty patch
+# Panzer Dragoon Orta – language and difficulty patch
 
-This patch lets the **Japanese** release of **Panzer Dragoon Orta** (original Xbox) run in any of the six languages the game already contains: **English, German, French, Spanish, Italian or Japanese**. It also switches the game to the **US difficulty levels** by default.
+This patch lets **Panzer Dragoon Orta** (original Xbox) run in any of the six languages on its disc: **English, German, French, Spanish, Italian or Japanese**, whatever console you play on. It also lets you choose the difficulty levels, and uses the **US difficulty levels** by default.
 
-The Japanese disc has every language on it, but the game picks one from your console's region. On a Japanese console it is always Japanese, with no way to change it in the game. With the patch, the game starts in the language you choose, whatever console you play on.
+Every region's disc has all six languages on it, but the game doesn't let you choose. It picks one from your console: Japanese on a Japanese console, English on an American one, and the system language on a European one. With the patch, the game always starts in the language you pick.
 
 ## What changes
 
 | Without the patch | With the patch |
 |---|---|
-| Menus, subtitles and story text in Japanese only (on a Japanese console) | In the language you choose |
-| Japanese difficulty levels | US difficulty levels (or keep the Japanese ones, your choice) |
+| The language depends on your console (a Japanese console is stuck on Japanese) | The language you choose, on any console |
+| Japanese difficulty levels on a Japanese console, US levels everywhere else | US difficulty levels on any console (or Japanese ones, if you prefer) |
 
-**About the difficulty:** the American release made the game a little easier. Its Easy and Normal both play like Japanese Easy, and its Hard plays like Japanese Normal. If you'd rather keep the original Japanese challenge, pick "Japanese difficulty" when the patcher asks.
+**About the difficulty:** the American release made the game a little easier. Its Easy and Normal both play like Japanese Easy, and its Hard plays like Japanese Normal. If you'd rather have the Japanese challenge, pick "Japanese difficulty" when the patcher asks.
 
 Your saves keep working. Saves you load use the difficulty you picked in the patcher.
 
@@ -21,7 +21,7 @@ Tested on a Japanese Xbox 360 (RGH, playing original Xbox games through backward
 
 ## What you need
 
-- **Your own copy of the Japanese disc**, copied to a folder (a `default.xbe` file plus the game's other files). This download contains no game files. The patcher changes the file you already have.
+- **Your own copy of the game** (any region), copied to a folder (a `default.xbe` file plus the game's other files). This download contains no game files. The patcher changes the file you already have.
 - A console that runs modified games: an **RGH/JTAG Xbox 360** with backward compatibility, or a modded original Xbox. Only the Xbox 360 has been tested.
 - A Windows PC with **Python 3** ([python.org](https://www.python.org/downloads/)). When you install it, tick **"Add python.exe to PATH"**.
 
@@ -42,7 +42,7 @@ Run the patcher again and pick another language or difficulty. It always starts 
 
 ## If something goes wrong
 
-- If your `default.xbe` isn't the one from the Japanese disc, or was already changed by another tool, the patcher changes **nothing** and tells you why.
+- If your `default.xbe` isn't one the patcher recognises, or was already changed by another tool, the patcher changes **nothing** and tells you why.
 - **To undo it:** your original file is kept next to the new one as `default.xbe.bak`. Delete `default.xbe` and rename `default.xbe.bak` to `default.xbe`.
 
 ## Credits

@@ -1,7 +1,8 @@
 # Technical notes
 
-Target: `default.xbe` of the Japanese Panzer Dragoon Orta disc (title ID 53450007), 4,292,608 bytes,
-SHA-1 `03f99b30b170213c7837620bec2b706154ba89c8`.
+Target: Panzer Dragoon Orta `default.xbe` (title ID 53450007), 4,292,608 bytes,
+SHA-1 `03f99b30b170213c7837620bec2b706154ba89c8` (taken from a Japanese disc; every region ships the same
+language data, and the patcher accepts any file whose patched bytes match).
 
 ## How the game picks its language
 
@@ -14,7 +15,7 @@ At boot, the function at VA `0x11820` calls `XGetGameRegion` (`0x22DC9E`) and st
   Spanish, Italian, anything else to English
 
 The language id is passed to `0x2A970`, which stores it at `[0x342620]`
-(0 Japanese, 1 English, 2 German, 3 French, 4 Spanish, 5 Italian). All six languages' data is on the Japanese disc.
+(0 Japanese, 1 English, 2 German, 3 French, 4 Spanish, 5 Italian). All six languages' data is on the disc.
 
 `[0x342648]` is a "not Japan" flag. About 60 places compute the effective difficulty as
 `max(0, [0x342638] - [0x342648])`, where `[0x342638]` is the menu difficulty (0/1/2). So with the flag set,
